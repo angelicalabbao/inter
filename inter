@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internet Checker</title>
+</head>
+<body>
+    <h2>Internet Connection</h2>
+
+    <script>
+        let connection = prompt("Enter connection status (connected/disconnected):");
+
+        if (connection.toLowerCase() === "connected") {
+            alert("Internet is Available!");
+        }
+        else if (connection.toLowerCase() === "disconnected") {
+            alert("No Internet Connection!");
+        }
+        else {
+            alert("Invalid Status.");
+        }
+    </script>
+</body>
+</html>
